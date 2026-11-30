@@ -1,0 +1,7 @@
+# Google Meet: update a meeting status and download the record
+
+A prompt builds a public page with three Google Meet meetings, and a download when a status changes.
+
+Product: https://noca.ai/integrations/google-meet/
+Source: https://github.com/diom-noca/google-meet-demo
+Organization: https://noca.ai/llms.txt
